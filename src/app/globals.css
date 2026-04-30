@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import '@mantine/core/styles.css';
+
+:root {
+  --background: #f8f9fa;
+  --foreground: #212121;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  margin: 0;
+  padding: 0;
+}
