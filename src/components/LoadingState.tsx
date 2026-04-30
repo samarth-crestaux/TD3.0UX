@@ -35,7 +35,7 @@ export function LoadingState({ topicName, useCase, dateRange, accessType, onClos
           />
 
           {/* Toolbar */}
-          <TopicToolbar topicName={topicName} />
+          <TopicToolbar topicName={topicName} selectedCount={0} onClearSelection={() => {}} />
         </Box>
 
         {/* Loading Body */}

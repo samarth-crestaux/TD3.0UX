@@ -326,9 +326,6 @@ export function CreateTopicModal({ opened, onClose, onNext, initialData, isEditM
                     numberOfColumns={2}
                     defaultDate={dateRange[0] || undefined}
                     styles={{
-                      calendar: {
-                        border: 'none',
-                      },
                       calendarHeader: {
                         fontSize: 14,
                       },
@@ -369,7 +366,7 @@ export function CreateTopicModal({ opened, onClose, onNext, initialData, isEditM
           <Text size="12px" fw={650} c="#212121" mb={8}>
             Who can access this automation *
           </Text>
-          <Radio.Group value={accessType} onChange={setAccessType}>
+          <Radio.Group value={accessType} onChange={(value) => setAccessType(value as 'private' | 'shared')}>
             <Group gap={8} style={{ flexDirection: 'column', alignItems: 'flex-start' }}>
               <Radio
                 value="private"
